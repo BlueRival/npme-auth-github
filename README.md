@@ -1,3 +1,9 @@
+> **No longer maintained.** BlueRival no longer works on this project. It stays here for reference: it gets no fixes, no security updates and no new releases. BlueRival's maintained open-source projects are at https://bluerival.com/oss.
+>
+> The npm package `npme-auth-github` is deprecated.
+>
+> This repository is BlueRival's fork of [npm/npme-auth-github](https://github.com/npm/npme-auth-github). Look there for the project itself.
+
 # npme-auth-github
 GitHub authentication and authorization strategy for npm Enterprise.
 
